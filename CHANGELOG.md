@@ -1,5 +1,202 @@
 # Void Powers changelog (since 1.7.2)
 
+## 1.65.4
+- Null's shade lances are now a smooth 3D mesh instead of stacked blocks: a long, thin black delta with a diamond cross-section and bright white edges, crossed by a narrower blade so it reads as a four-edged spine from any angle, narrowing to a needle point.
+
+## 1.65.3
+- Null's shade lances are reshaped into a very thin delta spine: a long black sliver tapering to a needle point, with a white spine down its middle. No grip or guard.
+
+## 1.65.2
+- Null's Shade Spears are real 3D lances now, not particles: a black leaf-bladed lance with a white ridge, crossguard and wrapped grip, with a white rim glow. They hang behind him without flickering, each already aimed at its target, then fly as homing projectiles. A lance that hits stays stuck in its target for a moment.
+
+## 1.65.1
+- Hover-then-fire moves (Null's Shade Spears, H4CK3R's Weapon Formation): each projectile now points at the foe it will chase while it waits (nearest foes shared out, or where you look), and stays visible until the moment it launches. Before, they vanished between release and launch and swung round as they fired.
+
+## 1.65.0
+- **Human:** a new choice on the character screen with no powers at all: no moves, no moves HUD, no dash, no passives, no intro. Just vanilla Minecraft.
+- **Character selection is optional:** new setting `characterSelection` in voidpowers-common.toml (default on). Off: the character screen is disabled and players start as Human. Operators can still hand out characters with /voidpowers give.
+- The Duelist Queen now lives in her own add-on, **The Duelist Queen** (DuelistQueen-1.0.0.jar), which needs this version.
+
+## 1.64.2
+- The Duelist Queen's shoulders are narrower and softer: arms set closer in, smaller domes, and small sloping pauldrons.
+- Fuller hands, and the rapier's grip now sits in her palm instead of floating behind it.
+- **Her eyes follow you:** the irises shift toward wherever you are (with a heart glint when she's flustered).
+- Smoother idle: the sword arm hangs easy with the rapier point toward the ground, and her other hand rests on her hip, elbow out. She eases slowly between poses at rest, quickly in a fight.
+
+## 1.64.1
+- The Duelist Queen's silhouette is smoother and less boxy:
+  - Arms and legs are rounded eight-sided tubes that taper: shoulder to elbow to wrist, thigh to knee to calf to ankle. Shoulders are domed and elbows and knees rounded.
+  - Her hips flare out below the waist under the skirt plating.
+  - Her legs are fuller (95% width instead of 78%), longer (1.65x) and set a little wider apart. She stands about 2.6 blocks tall.
+
+## 1.63.2
+- The Duelist Queen's shoulders and hips now move with her torso, so her legs stay under her hips however she leans or turns (one leg had drifted toward the middle).
+- Smoother low-poly limbs: each segment has cut corners, with rounded shoulders, hip joints, elbows, knees and calves.
+- In creative mode, a golden apple tames her instantly (for building and testing).
+
+## 1.63.0
+- Fixed the Duelist Queen's torso and head slowly spinning in circles (their tilts piled up frame after frame).
+- **Expressions:** 8 painted faces (normal, blink, smile, laugh, angry, sad, surprised, blushing). She blinks now and then, her face follows her mood, she glares in a fight, looks sad while yielding, and flinches when hit.
+- **Emotes:** wave, curtsy, laugh, pout (arms crossed, chin up), dance, cheer and blow a kiss, from a new row on her screen. She also reacts with them on her own: cheering at a gift she loves, curtsying at one she likes, pouting at one she hates, laughing, blushing or blowing a kiss at compliments, waving when a date starts or with her morning gift, a kiss when you become sweethearts, a cheer at your proposal. At ease, she sometimes stretches, waves at you or dances.
+
+## 1.62.0
+- **A life with the Duelist Queen.** Right-click your tamed Queen to open her relationship screen (sneak + right-click still toggles stay/follow):
+  - Her portrait, ten hearts of affection (0-1000), your stage (Sworn Blade, Ally, Friend, Close Friend, Devoted), whether you're sweethearts or married, her mood, and what she just said.
+  - **Talk** (new lines as you grow closer), **Compliment**, **Give Gift** (what you're holding: she loves cake, diamonds, amethyst, alliums, lilacs and enchanted golden apples, likes flowers, sweets and gold, and hates rotten flesh, spider eyes and bones; 3 gifts a day), **Spar** (she trains you: Strength and Speed for 2 minutes), **Hold Hands** (Close Friend: hearts, Regeneration), **Go on a Date** (Friend: she walks at your side for 3 minutes, growing closer), **Ask Her Out** (600 affection: sweethearts), **Propose** (sweethearts at 850, with a diamond: married, with fireworks).
+  - Sweethearts: Regeneration while she's near. Married: Regeneration and Resistance near her, and a gift from her every morning.
+
+## 1.61.6
+- Fixed the Duelist Queen's long hair flinging out like a sheet: it hangs down whatever her head does, with only a gentle sway.
+
+## 1.61.5
+- The Duelist Queen's idle no longer looks stiff: her sword arm is bent with the rapier held low before her, and her free hand rests on her hip with the elbow out. When she walks, both arms loosen into a natural swing.
+
+## 1.61.4
+- The Duelist Queen's skirt now ends above the knee and her footwear is ankle boots with a gold anklet (bare legs between). The knee guards and greaves are gone.
+- Rounded elbow and knee joints keep her limbs whole when they bend.
+- Realistic posing: a relaxed contrapposto idle (weight on one leg, rapier held low, free arm loose, arms swinging against the legs as she walks, gentle hip sway). Every move is at natural angles, and all joints ease smoothly from pose to pose.
+- Queens spawned in older versions swap their netherite sword for the rapier.
+
+## 1.61.1
+- The Duelist Queen is slender and much taller, an enderman-like build with a longer torso: legs 1.5x and arms 1.45x longer at 78% width, torso 1.2x longer and slightly narrower, head full size. She stands about 2.5 blocks tall (hitbox to match). Every part is stretched whole, so the torso's shape is kept.
+
+## 1.61.0
+- **Tame the Duelist Queen.** Beat her down to 10% and she yields, kneeling (she can't be hurt for 15 seconds). Offer her a golden apple and she pledges her blade to you: full health, no boss bar, she follows you (teleporting if left far behind), fights whatever attacks you or her and whatever you attack, never harms players or your pets, and heals between fights. Sneak + right-click to make her hold her ground or follow. Ignore her while she yields and she rises to fight again, and can then be slain.
+- **New low-poly model** in the style of the community's Blockbench female models. The torso is the original model unchanged (chest, waist, hips, back and curves). It now has a full-size 8x8x8 head with a large, detailed face, chunky side-swept bangs, face-framing locks and long hair down her back that sways, elf ears, slim tapered arms with hands, tapered legs with knees and boots, and her armour, circlet, earrings and hip bow refitted. Back to about 2 blocks tall.
+
+## 1.60.4
+- The Duelist Queen is taller and longer-limbed: legs 30% longer, arms 25% longer, a longer torso and a smaller head (about 2.1 blocks tall). Every part is stretched whole, so the model's shape and details are kept.
+- Her face is redrawn at double the texture resolution with proper proportions: an open forehead under a light side-swept fringe, large almond eyes with winged liner, fine arched brows, a defined nose and mouth.
+- New weapon: **The Queen's Rapier**, a 3D-modelled rapier with a long, thin fullered blade, a gold swept cup hilt with quillons and knuckle-bow, a violet gem, a wrapped grip and a pommel. She fights with it and drops it (Sharpness V, Sweeping Edge III, Unbreaking III). It's also in the Combat tab.
+
+## 1.60.3
+- The Duelist Queen gets an elven look and 3D detail, all layered on top of her model (nothing of it changed):
+  pointed elf ears, an elven face (almond eyes swept up with winged liner, arched brows, high cheekbones), a raised
+  gold circlet with a gem and crest, face-framing locks of hair, drop earrings, and a high ponytail that sways and
+  streams out when she dashes.
+- Armour pieces: layered pauldrons, wrist cuffs, knee guards, boot cuffs, flared side tassets and a gem-set front
+  panel on the skirt, and a violet ribbon bow on her hip with trailing tails.
+
+## 1.60.2
+- The Duelist Queen uses her updated model exactly as made, with elbows and knees added so her arms and legs bend; her blade follows her forearm.
+- New outfit texture: an armored crop top with long sleeves, gold-trimmed scoop neckline and filigree, a bare midriff, and a plated armored skirt with a gold waistband, hem and gem motifs; knee guards, decorated greaves and boots. Repainted face, hair and jeweled circlet.
+- Her animations were reworked for the new joints: bent-elbow guard, coiled lunge, whip-through cuts, real kneel, beckoning taunt and knee bend while walking.
+
+## 1.60.1
+- The Duelist Queen now uses her original model exactly as made (every cube, pivot and rotation), drawn at its true size.
+- New hand-painted texture at 4x resolution: shaded plate armour with gold filigree and violet inlays, a detailed face, layered silver hair and a jewelled circlet.
+
+## 1.60.0
+- **New boss: the Duelist Queen.** A void swordswoman in fitted plate with a cape, ponytail and gold circlet, who fights like a fencer (500 HP, spawn egg in the Spawn Eggs tab).
+  - Moves: Lunge, Flourish (three cuts), Riposte (blows landed in her guard are turned aside and answered), Sword Ring (six spectral blades that hunt you), and a ponytail-flip Taunt when you keep your distance.
+  - At half health she kneels and rises for her Second Act: Mirror Waltz (flashes round you and cuts from three sides) and Blade Storm (swords rain on the arena).
+  - She's open after a Lunge, Waltz or Storm (blows land harder). She drops The Queen's Blade (Sharpness V, Sweeping Edge III, Unbreaking III).
+
+## 1.59.0
+More CurseForge suggestions:
+- **Satoru Gojo** (Jujutsu Kaisen): Infinity always on (projectiles stop short of him, blows land at a third), Lapse: Blue, Reversal: Red, Hollow Technique: Purple, Blink, Infinity: Amplified (untouchable 10s), Domain Expansion: Unlimited Void (everyone within 14 blocks barely able to move for 8s). Ascension "The Honored One".
+- **Notch** (the Creator of Minecraft legend): Golden Apple Rain, Golden Wall, Smite, Despawn, Creative Mode, Regenerate World. Ascension "The Creator Returns".
+- Both unlock after King Orange (50 and 55 levels by default) and can be handed out with /voidpowers give.
+- **Balance:** beams do 3 damage a tick instead of 10, and reach at most 96 blocks. Both are new settings: `beamDamage` and `beamRange`.
+
+## 1.58.0
+Suggested on CurseForge:
+- **Who may have powers** (new server setting `powerAccess` in voidpowers-common.toml):
+  - EVERYONE: every player (the default, as before).
+  - OPERATORS: operators only; everyone else plays vanilla.
+  - CREATIVE: players in creative mode only.
+  - GRANTED: only players an operator has granted (operators always may).
+  - Anyone who loses access goes back to the Mortal within a few seconds.
+- **New operator command `/voidpowers`:**
+  - `grant <players>` and `revoke <players>` allow or take away powers.
+  - `give <players> <character>` makes them that character now, with no XP cost or unlock order.
+  - `access` shows the current setting.
+- **Unlock costs** now cover every character in the unlock order, H4CK3R, Null and King Orange included (`unlockCosts`; defaults 35, 40 and 45 levels).
+- **The Dark Lord can ascend, as the description always said**, and so can H4CK3R ("Root Access"), Null and King Orange (wielding the game icon). Press the transform key: bigger, stronger powers and great toughness, as with the Chosen One.
+
+## 1.57.11
+- Fixed: with a shader pack, dark rings formed round you in front of a black hole. The pack's outline round you was being bent into them; the area kept out of the bent light now reaches a few pixels past your edge.
+
+## 1.57.10
+- Fixed: with a shader pack, the outline kept out of a black hole's bent light was offset from you, so you were still bent. The mask is now drawn with exactly the camera and pose you were rendered with that frame (captured as you're drawn), so it lines up with you.
+
+## 1.57.9
+- Fixed: with a shader pack, a rectangle round you showed no black hole. The mask that keeps you unbent, and the scene depth the hole's light uses, were being swapped for the pack's own textures as the hole was drawn. They now reach it intact: only your actual outline is left unbent, and things standing in front of a hole keep their own light too.
+
+## 1.57.8
+- Fixed: with a shader pack, black holes were invisible in 1.57.7. Drawing you into the mask that keeps you unbent went through the pack's own programs, which left the drawing state changed, so the hole drew nothing. The state is now put back right after, and the mask is only trusted inside the box you take up on screen.
+
+## 1.57.7
+- With a shader pack on, black holes no longer bend you in third person, and the hole stays fully visible. Just before the hole's light is bent, you (and whatever you're holding) are drawn on your own into a mask from the camera's exact view, and every pixel you cover is left as it is. Bent light around the hole never picks you up either, so there are no stretched copies of you round its edge.
+
+## 1.57.6
+- Null's shadow wisps no longer show in your own first-person view.
+- H4CK3R, Null and King Orange no longer stand with their hands clasped behind their back while holding their weapon (it stuck out from behind them). With it in hand they each have their own stances, standing, walking, running, sneaking and flying:
+  - Null holds his blade lowered at his side, trailing down behind him.
+  - H4CK3R holds his sword low, its point dropped toward the ground ahead.
+  - King Orange holds his staff up like a sceptre.
+
+## 1.57.5
+- Every animation is more exaggerated. Abilities, unarmed attacks, dashes and moves are played about 30% bigger: the torso twists and bends further, the hips sink deeper, the legs step wider, and lunges carry further. The joint limits are loosened a little so the bigger poses aren't clipped back.
+- Weapon animations swing wider arcs and turn the hips and shoulders harder, and sink and lunge further. The blade is still angled from where the hand goes and turned in the hand to stay clear of the body.
+
+## 1.57.4
+- Every weapon has its own reworked animations, built the way Null Edge's were: a wind-up with the weight going back, a strike in two or three frames on a step, a carry-through past the target, then back to guard. Each weapon has its own combo, tempo, footwork and grip:
+  - Nathan's sword (quick, energetic longsword), Daemon's sword (a paladin's cuts with the off hand up as a guard), Leo's sword (light and acrobatic), Derek's sword (wide sweeps, the free hand charged), H4CK3R's sword (exact and economical).
+  - Chaos's great sword and Kuro's buster sword in both hands, the whole body behind each swing; the Weeping Greatsword the heaviest of all.
+  - Teufel's scythe, Vlad's glaive, Fleur's staff and King Orange's staff held at the right points along the shaft, with sweeps, thrusts and blows from both ends.
+  - Vain's dagger in quick stabs and slashes; Orion's gauntlet and the Fire Hands as real boxing (jab, cross, hook, uppercut, overhand); Claire's pistols as gun-kata with a pistol-whip.
+  - The Void Reaper, the twin reapers, the Vira-Blades and Nightmare's axes in alternating cuts, then both together; every plunge from the air.
+  - Every weapon's right-click has its own animation matching what it does (Blink Cut, Reaper's Whirl, Sword Recall, Glaive Vault, Thunder Cleave, Venom Flurry, Gilded Lance, Ruinous Slam, Buster Spin, Impale, the King's gold-block swing).
+- Weapons follow the animations properly: the held weapon's angle is worked out from where the hand goes, so a blade lies flat in a flat cut, points ahead in a thrust and trails behind on the wind-up. When a pose would put a blade or its handle through your body, the wrist turns it over to keep it clear, every frame.
+- Fixed: with a shader pack, black holes were invisible after 1.57.3.
+
+## 1.57.3
+- Black holes no longer bend you: with a shader pack on, you (and in first person your hands and weapon) keep your own light, and the bent light around a hole no longer drags copies of you round it.
+- Null Edge animations: the rising cut's follow-through swings out to the side instead of through the head, and the spinning cut is now a wheel cut (a hard turn of the hips and shoulders with the blade held out flat) rather than a full spin, which the animation system cut short.
+- Held blades are now checked against the body in every reworked animation (blade and handle, at each weapon's real length), so none passes through the head, torso or legs.
+
+## 1.57.2
+- Weapon animation rework begins with Null Edge (a style check before the rest of the weapons): seven new animations of its own, built like real swordwork. Each cut winds up with the weight sinking back and the hips turning away, strikes in two or three frames on a step, carries through past the target, then settles back to guard. The blade lies flat along flat cuts instead of standing upright.
+  - The five-cut combo: a flat cut right to left, a rising cut from low left, a two-handed overhead cut on a deep step, a spinning cut with the blade held out flat, and a lunging thrust from the hip.
+  - The rush blow: dropped low with the blade trailing, then a lunge that cuts across.
+  - Severance: a crouched iai draw, the hand on the hilt at the left hip, the cut out in one frame, held while the crescents bloom, then the blade slowly put away.
+
+## 1.57.1
+- Sharper effects across the whole mod: hits, cuts, crescents, spikes, flashes, rings, shockwaves and pulled rubble are now drawn as hard-edged shapes in each power's colour (a deep solid body with a bright hairline rim, like Null's shadows) instead of soft glows. Bursts get a sharp star flash and flying shards; slashes and crescents are solid blades of light; spikes are faceted shards. Fire, smoke and dust stay soft.
+- Fixed: thrown and summoned items (King Orange's giant sword and arrows, the Dark Lord's blades, other plain items) flew on their side instead of point first. Each item's own display rotation is now allowed for.
+- Fixed: Herobrine's Gravity Grip threw up odd textured blocks. Its debris is now sharp shards circling the target.
+- Null is more varied:
+  - New move, Shade Spears (replaces Thorn Line): hold to gather up to ten black lances in a fan behind you; let go and they fire one by one, curve after your foes and pin them.
+  - New weapon, Null Edge: a black blade with a white edge. Right-click for Severance: a flash-step cut 10 blocks ahead; a beat later crescents bloom along the line and everything on it is cut.
+
+## 1.57.0
+- New character: **Null**, a figure made of nothing: pitch black from head to foot, with thin white slit eyes. He flies, and his shadows have an edge: solid black blades with hairline white rims, never smoke.
+  - Shadow Fang: three razor crescents fanned out ahead, each cutting along 18 blocks.
+  - Umbral Step: sink into the dark and rise behind your target, blade first.
+  - Thorn Line: black thorns tear out of the ground in a line, throwing what they catch.
+  - Grasp of Nothing: shadow claws snare every foe within 14 blocks and drag them in.
+  - Eclipse Veil: 10 seconds as living shadow: unseen, faster, and every blow lands half again as hard and bursts into shards.
+  - Null Field (ultimate): a dome of black thorns closes round you, the inside goes dark, and a storm of crescents cuts everything in it.
+- New character: **King Orange**, from Animation vs. Minecraft: dark orange (#CC6600) with his yellow three-pointed crown, and his magenta staff with a command block in its head. Every command he runs shows above the hotbar.
+  - Item Barrage: the staff fires a stream of fire charges and arrows that chase your foes.
+  - Giant Weapon: a giant netherite sword is built over where you look and driven down point first.
+  - Black Lightning: black lightning crashes three times on every foe near where you look.
+  - Obsidian Spikes: three rings of real obsidian spikes burst out round you (they crumble after five seconds; only air is ever filled).
+  - Command: Shield: a white command shield for 10 seconds: projectiles are deleted and blows softened.
+  - Game Icon Singularity (hold): a white beam feeds a black hole that grows as you hold, then devours the land and collapses.
+  - His staff's right-click: a gold-block bludgeon blow with a shock.
+- Null and King Orange join the unlock order after H4CK3R.
+- New boss: **The Animator's Cursor** (spawn egg in the Spawn Eggs tab): the animator's arrow pointer, three blocks tall, with a boss bar. It's tough except when frozen.
+  - Click: marks a spot and stabs down point first. If it misses, it's stuck in the ground "Not Responding" and takes full damage.
+  - Select & Drag: outlines you, grabs you, hauls you up and slams you down. Hurt it enough to break free.
+  - Context Menu: a right-click menu opens beside it and slams down flat on you.
+  - Marquee Delete: selection boxes are dragged over the ground, and whatever is inside when they close is deleted. Step out.
+  - Pen Tool: draws arrows in the air, which then fly at you.
+  - Second phase, at half health (red bar, faster): End Task (the Task Manager locks on; break line of sight before the bar fills), Loading (the busy spinner sends rings along the ground; jump them), double-clicks, and more selection boxes.
+  - Ctrl+Z: once, near death, it undoes a fifth of its health.
+  - Its AI goes after whoever hurts it most, leads moving targets, sidesteps shots and anyone lining up a bow, passes through blocks, and never repeats a move twice in a row.
+
 ## 1.56.10
 - Entity 303's Weeping Greatsword attacks faster: attack speed up from 1.0 to 2.4 swings a second (still a little slower than Herobrine's reapers, for its weight). With Epic Fight, its greatsword moveset plays faster to match.
 
