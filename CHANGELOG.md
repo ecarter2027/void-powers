@@ -1,5 +1,30 @@
 # Void Powers changelog (since 1.7.2)
 
+## 1.67.0
+(Includes 1.66.0, which was never published.)
+
+**Updating from the separate Duelist Queen mod? Delete its old `DuelistQueen-….jar` first.** She's part of this mod again, and the game won't start with both installed. Your worlds carry on as they were.
+
+### New
+- **Phoenix9**, a new character: purple-lightning arm blades and a Kamui eye, with black and red flames to switch between.
+  - **Time Stop:** freezes the world around you until you let it go. It works with and without a shader pack.
+  - **Flame Dance, Erasure, Lightning Cloak** and **Amaterasu Storm**. The red Amaterasu Storm plays as a cutscene.
+  - Resistance IV at all times.
+- **The Duelist Queen is built in.** The void swordswoman boss no longer needs her own add-on.
+- **Duelist's Challenge:** call her in survival. Craft it from paper, 2 gold ingots and 2 amethyst shards, then use it on the ground at dusk or by night.
+- **New boss mechanics:**
+  - She fights you inside a duelling circle and brings back anyone who runs from it.
+  - Meet her lunge with a raised shield to **parry** it. She staggers, and your hits land harder.
+  - In her second act, two **shadow doubles** rise to fight beside her.
+  - Near the end she makes a **last stand**.
+- **A Void Powers creative tab** with every weapon, Arc and spawn egg.
+
+### Improved
+- The Duelist Queen has a new blocky, low-poly model.
+
+### Credits
+- The Duelist Queen's model is based on "Succubus Boss for Model Engine" by SuccubusInSc (CC-BY-4.0).
+
 ## 1.65.4
 - Null's shade lances are now a smooth 3D mesh instead of stacked blocks: a long, thin black delta with a diamond cross-section and bright white edges, crossed by a narrower blade so it reads as a four-edged spine from any angle, narrowing to a needle point.
 
