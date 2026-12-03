@@ -18,6 +18,7 @@ Or play as a plain **Human**, with no powers at all.
 - **Satoru Gojo** (*Jujutsu Kaisen*): Infinity is always on. Blue, Red, Hollow Purple, Blink, Infinity: Amplified and Domain Expansion: Unlimited Void.
 - **Notch**, the Creator of Minecraft legend: golden apple rain, walls of gold, lightning from a clear sky, Despawn, Creative Mode and Regenerate World.
 - **Twelve Eternal Conflict warriors** (ZNathan Animations): Nathan, Teufel, Daemon, Orion, Leo, Vlad, Derek, Claire, Vain, Fleur, Chaos and Kuro. Each has their own weapon and six moves. They unlock by crafting their Arc.
+- **Phoenix9**, an original character: time stop, black and red flames, Erasure and the Amaterasu Storm.
 - **Mortal**: no powers, just skill. A boxer's combo, a sidestep and a fighter's basics.
 - **Human**: no moves, no move bar, no dash. Vanilla Minecraft, for players who want normal combat on a powered server.
 
@@ -25,6 +26,9 @@ Or play as a plain **Human**, with no powers at all.
 - **Unlocking (survival):** everyone starts as a Mortal. The legends unlock in order, each costing XP levels. Creative mode skips this, the costs are configurable, and operators can turn it off.
 - **Awakening:** Herobrine and Entity 303 awaken by dealing and taking damage, then **transform** (G) into titans five times your size.
 - **Ascension:** several characters ascend instead.
+
+## The Duelist Queen
+A void swordswoman boss with a pair of Twilight Sickles. Craft a Duelist's Challenge and use it at dusk to call her. Her model is based on "Succubus Boss for Model Engine" by SuccubusInSc (CC-BY-4.0).
 
 ## For servers
 In `voidpowers-common.toml` you can set:
@@ -38,7 +42,6 @@ Operators can hand anyone a character with `/voidpowers give`.
 
 ## Add-ons
 - **Void Powers: Epic Fight:** full Epic Fight movesets for every Void Powers weapon.
-- **The Duelist Queen:** a void swordswoman boss you can defeat, tame and befriend.
 
 ## Requirements
 - Minecraft 1.20.1 and Forge 47+, with **PlayerAnimator**, **Photon** and **LDLib**.
