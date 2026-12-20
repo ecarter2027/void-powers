@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:void_heart"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "EEE",
+      "EHE",
+      "EEE"
+    ],
+    "key": {
+      "E": {
+        "item": "void:void_essence"
+      },
+      "H": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    "result": {
+      "item": "void:void_heart",
+      "count": 1
+    }
+  }
+}

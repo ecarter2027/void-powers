@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Void Powers BP",
+    "description": "Wield the power of the void.",
+    "uuid": "9f0e7637-0ac2-4416-8902-d32cc528cc3a",
+    "version": [
+      1,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "36c5ed7e-2363-4693-a9ca-ac107d0837d3",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "d85f85e9-710b-4275-92f6-3a4646f25a08",
+      "version": [
+        1,
+        1,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "882045e6-401a-4a4d-9c20-286f072270ca",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}
