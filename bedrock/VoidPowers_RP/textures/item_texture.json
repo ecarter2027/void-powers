@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "void_powers",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "void_essence": {
+      "textures": "textures/items/void_essence"
+    },
+    "rift_blade": {
+      "textures": "textures/items/rift_blade"
+    },
+    "void_core": {
+      "textures": "textures/items/void_core"
+    },
+    "void_heart": {
+      "textures": "textures/items/void_heart"
+    },
+    "void_codex": {
+      "textures": "textures/items/void_codex"
+    },
+    "phoenix_longsword": {
+      "textures": "textures/items/phoenix_longsword"
+    }
+  }
+}

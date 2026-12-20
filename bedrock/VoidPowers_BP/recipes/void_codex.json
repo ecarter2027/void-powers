@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:void_codex"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " E ",
+      "EBE",
+      " E "
+    ],
+    "key": {
+      "E": {
+        "item": "void:void_essence"
+      },
+      "B": {
+        "item": "minecraft:book"
+      }
+    },
+    "result": {
+      "item": "void:void_codex",
+      "count": 1
+    }
+  }
+}

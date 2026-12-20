@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "void:void_core"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " E ",
+      "EDE",
+      " E "
+    ],
+    "key": {
+      "E": {
+        "item": "void:void_essence"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "result": {
+      "item": "void:void_core",
+      "count": 1
+    }
+  }
+}
